@@ -1,0 +1,7 @@
+552 CAD references and footprints match BOM
+96 input legs traced through both series resistors. Six clock branches, controls, sockets, J9/J10 and H2 manifest checked.
+Timing model passed at 15 MHz. No measured times.
+EEG map verified on J11
+J2 fuse, diode polarity, digital startup pulls, gate driver, six separate source outputs and IDC spare pins verified.
+KiCad report summaries clean. 552 placements match BOM. 3903 segments and 1081 vias. Six input headers, 11 Gerbers, two drill files and four mounting coordinates checked.
+161 digital transitions checked. Maximum nearest GND via distance 3.354 mm. Over 3 mm 7

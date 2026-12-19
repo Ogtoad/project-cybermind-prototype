@@ -1,0 +1,7 @@
+set -e
+python ri.py
+cd RevI/cad
+kicad-cli sch erc -o ../erc.txt AFE40-I.kicad_sch
+kicad-cli sch export netlist --format kicadxml -o ../nets.xml AFE40-I.kicad_sch
+kicad-cli sch export pdf -o ../../review.pdf AFE40-I.kicad_sch
+head -16 ../erc.txt

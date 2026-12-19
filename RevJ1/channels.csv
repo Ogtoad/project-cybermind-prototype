@@ -1,0 +1,49 @@
+channel,role,port,P,N,chip,local,SPI,x_mm,y_mm,reference
+1,cervical,J1,1,2,U1,1,A,27,15,H2 TP33
+2,cervical,J1,3,4,U1,2,A,27,25,H2 TP33
+3,cervical,J1,5,6,U1,3,A,27,35,H2 TP33
+4,cervical,J1,7,8,U1,4,A,27,45,H2 TP33
+5,cervical,J1,9,10,U1,5,A,27,55,H2 TP33
+6,cervical,J1,11,12,U1,6,A,27,65,H2 TP33
+7,cervical,J1,13,14,U1,7,A,27,75,H2 TP33
+8,cervical,J1,15,16,U1,8,A,27,85,H2 TP33
+9,cervical,J2,1,2,U2,1,A,37,15,H2 TP33
+10,cervical,J2,3,4,U2,2,A,37,25,H2 TP33
+11,cervical,J2,5,6,U2,3,A,37,35,H2 TP33
+12,cervical,J2,7,8,U2,4,A,37,45,H2 TP33
+13,cervical,J2,9,10,U2,5,A,37,55,H2 TP33
+14,cervical,J2,11,12,U2,6,A,37,65,H2 TP33
+15,cervical,J2,13,14,U2,7,A,37,75,H2 TP33
+16,cervical,J2,15,16,U2,8,A,37,85,H2 TP33
+17,cervical,J3,1,2,U3,1,B,47,15,H2 TP33
+18,cervical,J3,3,4,U3,2,B,47,25,H2 TP33
+19,cervical,J3,5,6,U3,3,B,47,35,H2 TP33
+20,cervical,J3,7,8,U3,4,B,47,45,H2 TP33
+21,cervical,J3,9,10,U3,5,B,47,55,H2 TP33
+22,cervical,J3,11,12,U3,6,B,47,65,H2 TP33
+23,cervical,J3,13,14,U3,7,B,47,75,H2 TP33
+24,cervical,J3,15,16,U3,8,B,47,85,H2 TP33
+25,cervical,J4,1,2,U4,1,B,57,15,H2 TP33
+26,cervical,J4,3,4,U4,2,B,57,25,H2 TP33
+27,cervical,J4,5,6,U4,3,B,57,35,H2 TP33
+28,cervical,J4,7,8,U4,4,B,57,45,H2 TP33
+29,cervical,J4,9,10,U4,5,B,57,55,H2 TP33
+30,cervical,J4,11,12,U4,6,B,57,65,H2 TP33
+31,cervical,J4,13,14,U4,7,B,57,75,H2 TP33
+32,cervical,J4,15,16,U4,8,B,57,85,H2 TP33
+33,left target,J8,1,2,U8,1,B,,,independent
+34,right target,J8,3,4,U8,2,B,,,independent
+35,left antagonist,J8,5,6,U8,3,B,,,independent
+36,right antagonist,J8,7,8,U8,4,B,,,independent
+37,left neck,J8,9,10,U8,5,B,,,independent
+38,right neck,J8,11,12,U8,6,B,,,independent
+39,ECG surrogate,J8,13,14,U8,7,B,,,independent
+40,witness,J8,15,16,U8,8,B,,,independent
+41,FC3,J11,1,2,U9,1,A,,,independent
+42,FCz,J11,3,4,U9,2,A,,,independent
+43,FC4,J11,5,6,U9,3,A,,,independent
+44,C3,J11,7,8,U9,4,A,,,independent
+45,Cz,J11,9,10,U9,5,A,,,independent
+46,C4,J11,11,12,U9,6,A,,,independent
+47,CP3,J11,13,14,U9,7,A,,,independent
+48,CP4,J11,15,16,U9,8,A,,,independent

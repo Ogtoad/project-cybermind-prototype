@@ -1,0 +1,3 @@
+457 CAD references and footprints match BOM
+80 input legs traced through both series resistors. Five clock branches, controls, sockets, J9/J10 and H2 manifest checked.
+Timing model passed at 15 MHz. No measured times.

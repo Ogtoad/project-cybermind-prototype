@@ -1,0 +1,21 @@
+J5,Net,Teensy 4.1,Mode
+1,GND,GND,Common downstream ground
+2,START,2,Output
+3,RESET_N,3,Output
+4,PWDN_N,4,Output
+5,SCLK_A,13,SPI SCK onboard LED load
+6,MOSI_A,11,SPI MOSI
+7,MISO_A,12,SPI MISO
+8,CS1_N,5,Output
+9,CS2_N,6,Output
+10,DRDY1_N,7,Input
+11,DRDY2_N,8,Input
+12,SCLK_B,27,SPI1 SCK
+13,MOSI_B,26,SPI1 MOSI
+14,MISO_B,1,SPI1 MISO
+15,CS3_N,9,Output
+16,CS4_N,10,Output
+17,DRDY3_N,14,Input
+18,DRDY4_N,15,Input
+19,GND,GND,Ground return
+20,GND,GND,Ground return

@@ -1,0 +1,11 @@
+Value,Footprint,Qty,Designators,Candidate spec
+0,Resistor_SMD:R_0805_2012Metric,2,R14 R24,0 ohm link
+100,Resistor_SMD:R_0805_2012Metric,32,R101 R103 R11 R111 R113 R121 R123 R13 R131 R133 R141 R143 R151 R153 R161 R163 R21 R23 R31 R33 R41 R43 R51 R53 R61 R63 R71 R73 R81 R83 R91 R93,"0.1% thin film, <=25 ppm/K, characterize matching"
+100n,Capacitor_SMD:C_0805_2012Metric,3,C116 C126 C156,"5% 25V or higher, measure at operating bias"
+10k,Resistor_SMD:R_0805_2012Metric,35,R10 R100 R102 R104 R110 R112 R12 R120 R122 R130 R132 R140 R142 R150 R152 R160 R162 R20 R22 R30 R32 R40 R42 R50 R52 R60 R62 R70 R72 R74 R80 R82 R84 R90 R92,"0.1% thin film, <=25 ppm/K, characterize matching"
+10n,Capacitor_SMD:C_0805_2012Metric,3,C136 C146 C166,"5% 25V or higher, measure at operating bias"
+1k,Resistor_SMD:R_0805_2012Metric,8,R114 R124 R134 R144 R154 R164 R34 R44,"0.1% thin film, <=25 ppm/K, characterize matching"
+1x4,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,1,J1,TSW-104-07-G-S
+2x9,Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical,1,J2,TSW-109-07-G-D
+4k99,Resistor_SMD:R_0805_2012Metric,3,R54 R64 R94,"0.1% thin film, <=25 ppm/K, characterize matching"
+9k09,Resistor_SMD:R_0805_2012Metric,6,R115 R125 R135 R145 R155 R165,"0.1% thin film, <=25 ppm/K, characterize matching"

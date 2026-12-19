@@ -1,0 +1,10 @@
+Item,Qty,Candidate,Verification
+Native USB controller,1,PJRC Teensy 4.1,Standard board at 600 MHz with headers
+Bench USB isolator,1,Analog Devices EVAL-ADuM4166EBZ,Review user guide and verify downstream VBUS and available current
+Host cable,1,USB data cable to evaluation board,Confirm connectors and high-speed enumeration
+Device cable,1,USB data cable from isolator to Teensy micro-B,Confirm connectors and high-speed enumeration
+Power,1,Independent downstream supply for USB evaluation board,Verify current and voltage against board guide
+AFE power,1,Current-limited 7 V supply,Separate output with no upstream ground connection
+Input harnesses,4,2x9 female 2.54 mm,Simulator only
+J6 harness,1,JST XH 2-way,Confirm polarity and wire gauge
+Mounting,4,M2.5 nonconductive standoffs,Check fit and board clearance

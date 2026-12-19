@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.cmk
+*.elf
+*.hex
+*.kicad_prl
+*-backups/
+RevK/build/
+RevK/demo.csv
+.toolchain/
+.venv/
+recordings/

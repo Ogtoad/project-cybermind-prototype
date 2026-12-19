@@ -1,0 +1,34 @@
+Ref,Value,Description,Manufacturer part candidate,Footprint candidate,Status
+U1,ADS1299IPAG,8 simultaneous 24-bit biopotential ADC channels,ADS1299IPAG,Package_QFP:TQFP-64_10x10mm_P0.5mm,selected for bench evaluation only
+J1,SIMULATOR ONLY,Matched test source; not an electrode connector,,Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical,candidate
+J2,HOST 3.3V LOGIC,"External clock, SPI and conversion controls",,Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical,candidate
+J3,REGULATED LAB DC,External +5.0 V analog and +3.3 V logic supplies,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,candidate
+R1,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R2,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R3,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R4,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R5,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R6,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R7,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R8,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R9,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R10,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R11,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+R12,10k,1% logic default,,Resistor_SMD:R_0603_1608Metric,candidate
+C1,1uF,AVDD pin 19 local; X7R 16V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C2,1uF,AVDD pin 21 local; X7R 16V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C3,1uF,AVDD pin 22 local; X7R 16V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C4,1uF,AVDD pin 56 local; X7R 16V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C5,1uF,AVDD pin 59 local; X7R 16V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C6,1uF,AVDD1 pin54; X7R 16V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C7,100nF,Analog HF bypass; X7R 16V+,,Capacitor_SMD:C_0603_1608Metric,candidate
+C8,1uF,DVDD pin48; X7R 10V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C9,1uF,DVDD pin50; X7R 10V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C10,100nF,Digital HF bypass; X7R 10V+,,Capacitor_SMD:C_0603_1608Metric,candidate
+C11,22uF,"Reference; X7R 25V, >=10uF effective",,Capacitor_SMD:C_1210_3225Metric,candidate
+C12,100nF,Reference HF bypass; X7R 25V,,Capacitor_SMD:C_0603_1608Metric,candidate
+C13,100uF,100uF effective; capacitor technology and footprint TBD,,,candidate
+C14,1uF,VCAP2; X7R 16V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C15,1uF,VCAP3 charge pump; X7R 25V+,,Capacitor_SMD:C_0805_2012Metric,candidate
+C16,100nF,VCAP3 HF bypass; X7R 25V+,,Capacitor_SMD:C_0603_1608Metric,candidate
+C17,1uF,VCAP4; X7R 16V+,,Capacitor_SMD:C_0805_2012Metric,candidate

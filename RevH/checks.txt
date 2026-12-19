@@ -1,0 +1,14 @@
+fixture 206 pin assignments agree
+array 105 pin assignments agree
+Array pads and polarity verified for 32 sites
+88 frequency points on exported graph. Max relative discrepancy 1.0427414023123808e-08
+Nominal uV/V and ohms per leg 97.07795359673818 99.01951266867295 0.1% divider corners uV/V 96.69608132385217 97.46132279010425
+Synthetic F322 receiver decode, max error in uV peak 0.0007410239078524672
+Target unloaded uV peak 1 J1 differential V peak 0.010301
+Synthetic F322 receiver decode, max error in uV peak 0.0068594437278743925
+Target unloaded uV peak 10 J1 differential V peak 0.10300999999999999
+Synthetic F322 receiver decode, max error in uV peak 0.0031352634091206255
+Target unloaded uV peak 100 J1 differential V peak 1.0300999999999998
+fixture 7 Gerber plot end markers verified
+array 6 Gerber plot end markers verified
+PASS | 3 synthetic levels, AWG tables, 4 bank mappings, corrupt packet rejection

@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AFE32 · Rev G costs</title>
+<style>body{background:#f2f5f6;color:#122c3d;margin:4vw auto;max-width:970px;padding:0 4vw;font:16px/1.5 system-ui}h1{font-size:clamp(26px,4vw,40px);margin:0}h2{font-size:20px;margin-top:30px}small,a{color:#006958}section{overflow:auto;background:white;border-radius:12px;padding:12px}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:right;border-bottom:1px solid #e1eaec;padding:7px}td:first-child,th:first-child{text-align:left}input,button,select{background:#f1f7fa;border:1px solid #cadde1;color:#154569;font:inherit;border-radius:5px;padding:5px}input{width:97px;text-align:right}button{cursor:pointer}tr.sum{font-weight:bold;background:#dcf4ea;color:#075644}label{display:inline-block;margin:4px}p{max-width:80ch}#parts{font-size:14px}</style>
+<small>AXLE &nbsp; / &nbsp; AFE32 &nbsp; / &nbsp; REV G &nbsp; • &nbsp; 17 DEC 2026</small>
+<h1>Prototype manufacturing costs</h1>
+<p>SEK excluding VAT. Each column models a separate order. Edit the lot charges or individual part prices to test a supplier quote. Changes last until reload.</p>
+<label>USB isolation <select id="iso"><option value="1">One shared</option><option value="each">One per unit</option><option value="0">Already owned</option></select></label>
+<label>Freight per lot <input id="ship" type="number" min="0" value="350"></label>
+<button onclick="location.reload()">Reset</button>
+<h2>Order budget</h2><section><table id="summary"></table></section>
+<p>One controller per unit. The one-board scenario budgets a five-board fabrication lot with only one populated. Confirm the six-layer bare board charge before committing. Excludes tools, input fixtures, supplies, cables, enclosures, labor for testing, import costs, procurement overhead, losses and spares.</p>
+<h2>Unit prices by order size</h2><section><table id="parts"></table></section>
+<p>Supplier snapshots may be stale. Allowances are estimates. Stock flags identify listings that indicated backorder. The controller and isolator are separate modules. Counts assume exact quantities.</p>
+<h2>Assembly assumptions</h2><p>Indicative <a href="https://jlcpcb.com/help/article/pcb-assembly-price">JLCPCB standard service fees</a> at an assumed 10 SEK/USD. Setup $25.56, stencil $8.21, labor $3.58, 16 feeders at $1.53. Per board, 1,058 SMT joints at $0.0016 and 122 manual joints at $0.0164 plus packing. The model combines retail components and service rates. Get a turnkey or consigned quote to confirm sourcing terms.</p>
+<script>
+const data=DATA_HERE, ns=[1,5,10], el=id=>document.getElementById(id), val=id=>Math.max(0,Number(el(id).value)||0);
+const edit=(id,v)=>'<input aria-label="'+id+'" type="number" min="0" step="any" id="'+id+'" value="'+v+'">';
+const line=(name,arr,cl='')=>'<tr class="'+cl+'"><td>'+name+'</td>'+arr.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+el('parts').innerHTML=line('Component',['Qty','1 board','5 boards','10 boards','Basis'])+data.map(([r,n,a,b,c,k,u],i)=>line(r,[n,...[a,b,c].map((x,j)=>edit('p'+i+'_'+j,x)),u?'<a href="'+u+'">'+k+'</a>':k])).join('');
+let base=line('Built units',ns)+line('Bare boards · lot',[1450,1450,2100].map((v,i)=>edit('pcb'+i,v)))+line('Assembly · lot',ns.map((n,i)=>edit('a'+i,((25.56+8.21+3.58+16*1.53+n*(1058*.0016+122*.0164+.5+.00003*216.48))*10).toFixed(4))));
+el('summary').innerHTML='<tbody>'+base+'</tbody><tbody id="results"></tbody>';
+function update(){let rows=ns.map((n,j)=>{let p=data.map((r,i)=>val('p'+i+'_'+j)*r[1]);let comp=p.slice(0,-2).reduce((a,b)=>a+b)*n,ctrl=p.at(-2)*n,iso=p.at(-1)*(el('iso').value=='each'?n:+el('iso').value),subtotal=comp+ctrl+val('a'+j)+val('pcb'+j)+val('ship');return [comp,ctrl,val('ship'),subtotal/n,iso,subtotal+iso,(subtotal+iso)/n]});
+el('results').innerHTML=['PCB parts','Controllers','Freight','Each before isolation','Isolation · lot','Order total','Each including isolation'].map((s,i)=>line(s,rows.map(r=>r[i].toLocaleString('en-GB',{maximumFractionDigits:0})),i>4?'sum':'')).join('')}
+document.addEventListener('input',update);update()
+</script></html>

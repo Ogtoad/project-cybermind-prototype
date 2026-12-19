@@ -1,0 +1,4 @@
+https://www.pjrc.com/teensy/td_161/teensy-package-1.61.0.tar.zst
+SHA-256:2ef8732bff9e46a52244accf651adcbbf896005f9eba00874d1c7856d43cfe04
+https://www.pjrc.com/teensy/td_158/teensy-compile-11.3.1-linux64.tar.zst
+SHA-256:9553a7d83b251717c94eb43318de6ca997cb461b19bc73a8c6ca10e9b83cccd4

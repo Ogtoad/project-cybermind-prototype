@@ -1,0 +1,4 @@
+545 CAD references and footprints match BOM
+96 input legs traced through both series resistors. Six clock branches, controls, sockets, J9/J10 and H2 manifest checked.
+Timing model passed at 15 MHz. No measured times.
+EEG map verified on J11

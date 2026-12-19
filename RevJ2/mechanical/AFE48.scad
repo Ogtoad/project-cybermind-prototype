@@ -1,0 +1,40 @@
+// J2 open laboratory guard. X right, Y down as viewed from component side.
+// Model top uses mirrored Y to match the board. All dimensions mm.
+part="assembly";
+$fn=48;
+W=192; H=210; wall=2.5; floorZ=3; h=32; lidZ=2.5;
+module holes(){for(x=[18,174],y=[10,200])translate([x,y,0])children();}
+module corners(){for(x=[7,185],y=[7,203])translate([x,y,0])children();}
+module slab(w,l,z,r=4){hull()for(x=[r,w-r],y=[r,l-r])translate([x,y,0])cylinder(r=r,h=z);}
+module base(){
+ difference(){
+ union(){
+ difference(){slab(W,H,h);translate([wall,wall,floorZ])cube([W-2*wall,H-2*wall,h]);}
+ holes()cylinder(d=6,h=11);
+ corners()cylinder(d=9.6,h=h);
+ }
+ holes()translate([0,0,-1])cylinder(d=2.9,h=15);
+ corners()translate([0,0,-1])cylinder(d=3.5,h=h+2);
+ translate([77,-1,12])cube([38,6,25]);
+ for(x=[35:7:63],y=[-1,H-4])for(u=[x,W-x])translate([u,y,15])cube([3,6,11]);
+ }
+}
+module lid(){
+ difference(){
+ slab(W,H,lidZ);
+ corners()translate([0,0,-1])cylinder(d=3.5,h=6);
+ for(x=[21,171],y=[39,105,171])translate([x-11,y-24,-1])cube([22,48,6]);
+ translate([71,4,-1])cube([50,67,6]);
+ translate([82,187,-1])cube([28,19,6]);
+ for(x=[55:8:135])translate([x,142,-1])cube([3,24,6]);
+ }
+}
+translate([0,H,0])mirror([0,1,0]){
+ if(part=="base"||part=="assembly")base();
+ if(part=="lid")lid();
+ if(part=="assembly"){
+ color("teal")translate([14,6,11])cube([164,198,1.6]);
+ color("orange")for(x=[20.73,171.27],y=[39,105,171])translate([x-4.5,y-16.5,12.6])cube([9,33,10]);
+ color("silver")translate([84.5,7,21])cube([23,61,3]);
+ color("gainsboro",.55)translate([0,0,h+10])lid();}
+}

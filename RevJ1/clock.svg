@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1188 840">
+<rect x="0" y="0" width="1188" height="840" rx="7" fill="#f7fafb"/>
+<text x="42" y="43" font-family="DejaVu Sans" font-size="16" fill="#007569" font-weight="700">AXLE AB    /    AFE48     +     J1      •      ENGINEERING REVIEW                                          18 DEC 2026     /     03</text>
+<text x="42" y="99" font-family="DejaVu Sans" font-size="36" fill="#10283e" font-weight="700">Clock and power review</text>
+<text x="42" y="811" font-family="DejaVu Sans" font-size="15" fill="#a83f19" font-weight="700">PHANTOM ONLY    /    NO BODY CONTACT                                      FABRICATION HOLD    •    VERIFY BEFORE RELEASE</text>
+<text x="42" y="138" font-family="DejaVu Sans" font-size="15" fill="#10283e" font-weight="400">Routed copper length   /   mm summed per net after the 33 Ω resistor   /   branches included</text>
+<text x="43" y="191" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK1</text>
+<rect x="145" y="174" width="514.0233" height="21" rx="7" fill="#007569"/>
+<text x="772" y="191" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">81.591 mm</text>
+<text x="938" y="191" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">4 vias</text>
+<text x="43" y="240" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK2</text>
+<rect x="145" y="223" width="570.3075" height="21" rx="7" fill="#007569"/>
+<text x="772" y="240" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">90.525 mm</text>
+<text x="938" y="240" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">4 vias</text>
+<text x="43" y="289" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK3</text>
+<rect x="145" y="272" width="274.4721" height="21" rx="7" fill="#007569"/>
+<text x="772" y="289" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">43.567 mm</text>
+<text x="938" y="289" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">4 vias</text>
+<text x="43" y="338" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK4</text>
+<rect x="145" y="321" width="233.12519999999998" height="21" rx="7" fill="#007569"/>
+<text x="772" y="338" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">37.004 mm</text>
+<text x="938" y="338" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">4 vias</text>
+<text x="43" y="387" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK5</text>
+<rect x="145" y="370" width="593.5356" height="21" rx="7" fill="#007569"/>
+<text x="772" y="387" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">94.212 mm</text>
+<text x="938" y="387" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">4 vias</text>
+<text x="43" y="436" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK6</text>
+<rect x="145" y="419" width="593.4096" height="21" rx="7" fill="#007569"/>
+<text x="772" y="436" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">94.192 mm</text>
+<text x="938" y="436" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">3 vias</text>
+<text x="45" y="535" font-family="DejaVu Sans" font-size="23" fill="#007569" font-weight="700">Common conversion clock</text>
+<text x="45" y="578" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">Y1 → U7 → R1–R6 → six ADS1299 inputs.</text>
+<text x="45" y="607" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">B3 serves CLK3 and CLK6. B4 serves CLK4 and CLK5.</text>
+<text x="45" y="636" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">Measure CLK against START at every converter.</text>
+<text x="45" y="665" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">Confirm that no device starts one cycle late.</text>
+<text x="605" y="535" font-family="DejaVu Sans" font-size="23" fill="#007569" font-weight="700">Power and return paths</text>
+<text x="605" y="578" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">F.Cu   /   ground   /   signal   /   5 V   /   ground   /   B.Cu</text>
+<text x="605" y="607" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">3.3 V uses routed traces. Check the farthest load.</text>
+<text x="605" y="636" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">Inspect return paths where clock nets change layers.</text>
+<text x="605" y="665" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">Probe for ringing with both SPI buses active.</text>
+<text x="45" y="743" font-family="DejaVu Sans" font-size="16" fill="#a83f19" font-weight="700">Net totals include pull resistor connections. Arrival times, noise and clock margins remain unmeasured.</text></svg>

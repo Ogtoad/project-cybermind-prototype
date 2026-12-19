@@ -1,0 +1,128 @@
+Ref,Value,Footprint,Part or selection requirement
+J5,3.3V LOGIC,Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical,2.54 mm vertical header
+J6,5V / 3.3V / GND,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,2.54 mm vertical header
+J7,EXTERNAL 2.048MHz,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,2.54 mm vertical header
+C101,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 19 local; X7R 16V+
+C102,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 21 local; X7R 16V+
+C103,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 22 local; X7R 16V+
+C104,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 56 local; X7R 16V+
+C105,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 59 local; X7R 16V+
+C106,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD1 pin54; X7R 16V+
+C107,100nF,Capacitor_SMD:C_0603_1608Metric,Analog HF bypass; X7R 16V+
+C108,1uF,Capacitor_SMD:C_0805_2012Metric,DVDD pin48; X7R 10V+
+C109,1uF,Capacitor_SMD:C_0805_2012Metric,DVDD pin50; X7R 10V+
+C110,100nF,Capacitor_SMD:C_0603_1608Metric,Digital HF bypass; X7R 10V+
+C111,22uF,Capacitor_SMD:C_1210_3225Metric,"Reference; X7R 25V, >=10uF effective"
+C112,100nF,Capacitor_SMD:C_0603_1608Metric,Reference HF bypass; X7R 25V
+C113,100uF,TBD,100uF effective; capacitor technology and footprint TBD
+C114,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP2; X7R 16V+
+C115,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP3 charge pump; X7R 25V+
+C116,100nF,Capacitor_SMD:C_0603_1608Metric,VCAP3 HF bypass; X7R 25V+
+C117,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP4; X7R 16V+
+J1,SIMULATOR ONLY 1,Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical,2.54 mm vertical header
+R101,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R102,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R103,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R104,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R105,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R106,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R107,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R108,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R109,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R110,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R111,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R112,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+U1,ADS1299IPAG,Package_QFP:TQFP-64_10x10mm_P0.5mm,ADS1299IPAG
+C301,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 19 local; X7R 16V+
+C302,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 21 local; X7R 16V+
+C303,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 22 local; X7R 16V+
+C304,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 56 local; X7R 16V+
+C305,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 59 local; X7R 16V+
+C306,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD1 pin54; X7R 16V+
+C307,100nF,Capacitor_SMD:C_0603_1608Metric,Analog HF bypass; X7R 16V+
+C308,1uF,Capacitor_SMD:C_0805_2012Metric,DVDD pin48; X7R 10V+
+C309,1uF,Capacitor_SMD:C_0805_2012Metric,DVDD pin50; X7R 10V+
+C310,100nF,Capacitor_SMD:C_0603_1608Metric,Digital HF bypass; X7R 10V+
+C311,22uF,Capacitor_SMD:C_1210_3225Metric,"Reference; X7R 25V, >=10uF effective"
+C312,100nF,Capacitor_SMD:C_0603_1608Metric,Reference HF bypass; X7R 25V
+C313,100uF,TBD,100uF effective; capacitor technology and footprint TBD
+C314,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP2; X7R 16V+
+C315,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP3 charge pump; X7R 25V+
+C316,100nF,Capacitor_SMD:C_0603_1608Metric,VCAP3 HF bypass; X7R 25V+
+C317,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP4; X7R 16V+
+J3,SIMULATOR ONLY 3,Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical,2.54 mm vertical header
+R301,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R302,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R303,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R304,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R305,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R306,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R307,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R308,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R309,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R310,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R311,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R312,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+U3,ADS1299IPAG,Package_QFP:TQFP-64_10x10mm_P0.5mm,ADS1299IPAG
+C201,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 19 local; X7R 16V+
+C202,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 21 local; X7R 16V+
+C203,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 22 local; X7R 16V+
+C204,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 56 local; X7R 16V+
+C205,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 59 local; X7R 16V+
+C206,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD1 pin54; X7R 16V+
+C207,100nF,Capacitor_SMD:C_0603_1608Metric,Analog HF bypass; X7R 16V+
+C208,1uF,Capacitor_SMD:C_0805_2012Metric,DVDD pin48; X7R 10V+
+C209,1uF,Capacitor_SMD:C_0805_2012Metric,DVDD pin50; X7R 10V+
+C210,100nF,Capacitor_SMD:C_0603_1608Metric,Digital HF bypass; X7R 10V+
+C211,22uF,Capacitor_SMD:C_1210_3225Metric,"Reference; X7R 25V, >=10uF effective"
+C212,100nF,Capacitor_SMD:C_0603_1608Metric,Reference HF bypass; X7R 25V
+C213,100uF,TBD,100uF effective; capacitor technology and footprint TBD
+C214,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP2; X7R 16V+
+C215,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP3 charge pump; X7R 25V+
+C216,100nF,Capacitor_SMD:C_0603_1608Metric,VCAP3 HF bypass; X7R 25V+
+C217,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP4; X7R 16V+
+J2,SIMULATOR ONLY 2,Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical,2.54 mm vertical header
+R201,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R202,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R203,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R204,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R205,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R206,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R207,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R208,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R209,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R210,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R211,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R212,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+U2,ADS1299IPAG,Package_QFP:TQFP-64_10x10mm_P0.5mm,ADS1299IPAG
+C401,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 19 local; X7R 16V+
+C402,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 21 local; X7R 16V+
+C403,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 22 local; X7R 16V+
+C404,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 56 local; X7R 16V+
+C405,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD pin 59 local; X7R 16V+
+C406,1uF,Capacitor_SMD:C_0805_2012Metric,AVDD1 pin54; X7R 16V+
+C407,100nF,Capacitor_SMD:C_0603_1608Metric,Analog HF bypass; X7R 16V+
+C408,1uF,Capacitor_SMD:C_0805_2012Metric,DVDD pin48; X7R 10V+
+C409,1uF,Capacitor_SMD:C_0805_2012Metric,DVDD pin50; X7R 10V+
+C410,100nF,Capacitor_SMD:C_0603_1608Metric,Digital HF bypass; X7R 10V+
+C411,22uF,Capacitor_SMD:C_1210_3225Metric,"Reference; X7R 25V, >=10uF effective"
+C412,100nF,Capacitor_SMD:C_0603_1608Metric,Reference HF bypass; X7R 25V
+C413,100uF,TBD,100uF effective; capacitor technology and footprint TBD
+C414,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP2; X7R 16V+
+C415,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP3 charge pump; X7R 25V+
+C416,100nF,Capacitor_SMD:C_0603_1608Metric,VCAP3 HF bypass; X7R 25V+
+C417,1uF,Capacitor_SMD:C_0805_2012Metric,VCAP4; X7R 16V+
+J4,SIMULATOR ONLY 4,Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical,2.54 mm vertical header
+R401,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R402,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R403,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R404,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R405,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R406,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R407,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R408,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R409,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R410,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R411,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+R412,10k,Resistor_SMD:R_0603_1608Metric,1% logic default
+U4,ADS1299IPAG,Package_QFP:TQFP-64_10x10mm_P0.5mm,ADS1299IPAG

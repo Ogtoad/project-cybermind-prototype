@@ -1,0 +1,8 @@
+set -e
+python makeJ2.py
+export XDG_CONFIG_HOME=/tmp/revicfg
+cd RevJ2
+kicad-cli sch export netlist --format kicadxml -o nets.xml cad/AFE48-J2.kicad_sch
+kicad-cli sch erc -o erc.txt cad/AFE48-J2.kicad_sch
+head -16 erc.txt
+python verify.py

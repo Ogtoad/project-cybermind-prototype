@@ -1,0 +1,33 @@
+group,item,qty_each,currency,tiers,basis,link
+PCB,ADS1299IPAG,6,SEK,1=996.02 10=833.504 25=792.9124,DigiKey SE listing,https://www.digikey.se/sv/products/detail/texas-instruments/ADS1299IPAG/3675170
+PCB,ASEM1-2.048MHZ-E,1,USD,1=3.27 10=2.861,DigiKey USD listing,https://www.digikey.com/en/products/detail/abracon-llc/ASEM1-2-048MHZ-E/29263837
+PCB,B2B-XH-A(LF)(SN),1,SEK,1=7,allowance,https://www.digikey.se/en/products/result?keywords=B2B-XH-A(LF)(SN)
+PCB,"BAV199,215",96,SEK,1=2.08 10=1.27 50=0.9032 100=0.7831 500=0.57052,J1 carried estimate,https://www.digikey.se/en/products/detail/nexperia-usa-inc/BAV199-215/763446
+PCB,GRM1885C1H222JA01D,48,SEK,1=2.5,allowance,https://www.digikey.se/en/products/result?keywords=GRM1885C1H222JA01D
+PCB,GRM188R71H103KA01D,2,SEK,1=0.6,allowance,https://www.digikey.se/en/products/result?keywords=GRM188R71H103KA01D
+PCB,GRM188R71H104KA93D,27,SEK,1=0.5,allowance,https://www.digikey.se/en/products/result?keywords=GRM188R71H104KA93D
+PCB,GRM21BR71E105KA99L,66,SEK,1=1.2,allowance,https://www.digikey.se/en/products/result?keywords=GRM21BR71E105KA99L
+PCB,GRM32ER71E226KE15L,10,SEK,1=7.61 10=4.759 50=3.6378,J1 carried estimate,https://www.digikey.se/en/products/detail/murata-electronics/GRM32ER71E226KE15L/2039092
+PCB,LT1763CS8-3.3#PBF,1,SEK,1=85.06 10=65.945,J1 carried estimate,https://www.digikey.se/en/products/detail/analog-devices-inc/LT1763CS8-3-3-PBF/891881
+PCB,LT1763CS8-5#PBF,1,SEK,1=85.06 10=65.945,J1 carried estimate,https://www.digikey.se/en/products/detail/analog-devices-inc/LT1763CS8-5-PBF/961471
+PCB,PPTC241LFBN-RC,2,SEK,1=12.95 10=11.014,J1 carried estimate,https://www.digikey.se/en/products/detail/sullins-connector-solutions/PPTC241LFBN-RC/810162
+PCB,RC0603FR-0712KL,74,SEK,1=0.2,allowance,https://www.digikey.se/en/products/result?keywords=RC0603FR-0712KL
+PCB,RC0603FR-071KL,96,SEK,1=0.2,allowance,https://www.digikey.se/en/products/result?keywords=RC0603FR-071KL
+PCB,RC0603FR-072K2L,96,SEK,1=0.2,allowance,https://www.digikey.se/en/products/result?keywords=RC0603FR-072K2L
+PCB,RC0603FR-0733RL,6,SEK,1=0.2,allowance,https://www.digikey.se/en/products/result?keywords=RC0603FR-0733RL
+PCB,SN74LVC125APWR,2,SEK,1=3.52 10=2.427,J1 carried estimate,https://www.digikey.se/en/products/detail/texas-instruments/SN74LVC125APWR/276865
+PCB,T491D107K010AT,6,SEK,1=15.61 10=10.375,J1 carried estimate,https://www.digikey.se/en/products/detail/kemet/T491D107K010AT/819094
+PCB,N2520-6002-RB,6,USD,1=2.40 10=2.041,DigiKey USD listing,https://www.digikey.com/en/products/detail/3m/N2520-6002-RB/755179
+PCB,TSW-106-07-G-S,2,SEK,1=12,allowance,https://www.digikey.se/sv/products/detail/samtec-inc/TSW-106-07-G-S/1101321
+PCB,"2N7002,215",1,SEK,1=4,allowance,https://www.digikey.se/sv/products/detail/nexperia-usa-inc/2N7002-215/762973
+PCB,0467.500NR,1,SEK,1=20,allowance,https://www.digikey.se/sv/products/detail/littelfuse-inc/0467-500NR/552311
+PCB,SS14,1,SEK,1=5,allowance,https://www.digikey.se/sv/products/detail/onsemi/SS14/965474
+kit,16996 Teensy headers,1,SEK,1=356.82,DigiKey SE listing,https://www.digikey.se/sv/products/detail/sparkfun-electronics/16996/13158152
+kit,89120-0101,6,SEK,1=19.75,DigiKey SE listing,https://www.digikey.se/en/products/detail/3m/89120-0101/229693
+kit,89116-0101,6,SEK,1=25,allowance,https://www.digikey.se/en/products/detail/3m/89116-0101/229692
+kit,3365/20 cut length metres,1.8,SEK,1=100,allowance,https://www.digikey.se/sv/products/detail/3m/3365-20/3867388
+kit,labels backshell insulation per loom,6,SEK,1=15,allowance,
+kit,loom assembly and test,6,SEK,1=65,allowance,
+kit,printed base and lid,1,SEK,1=450,allowance,
+kit,hardware set,1,SEK,1=85,allowance,
+kit,JST lead and USB cable,1,SEK,1=110,allowance,

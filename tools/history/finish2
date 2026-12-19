@@ -1,0 +1,5 @@
+set -e
+bash kcheck 135
+python clean2.py
+bash kcheck final
+bash kexport

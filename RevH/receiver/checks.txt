@@ -1,0 +1,9 @@
+PASS | 1180 pin assignments including 256 converter pins and all 32 input pairs
+PASS | buffered clocks and START, dual SPI, four chip selects and four DRDY lines
+PASS | 367 physical components
+PASS | 19 BOM lines match all 367 placement references
+PASS | 11 Gerber end markers, 734 plated holes and 4 NPTH, no CAM geometry inspection
+PASS | 6 ARM ELF images
+PASS | 3 distinct Intel HEX images with valid checksums
+PASS | 48 socket assignments and Rev F controller GPIO map
+PASS | 32 synthetic tone fits, DC, phase, gain, rollover and corrupt packet rejection

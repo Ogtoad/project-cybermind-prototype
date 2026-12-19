@@ -1,0 +1,121 @@
+receiver,pin,channel,polarity,role,wire
+J1,1,1,P,cervical,straight through
+J1,2,1,N,cervical,straight through
+J1,3,2,P,cervical,straight through
+J1,4,2,N,cervical,straight through
+J1,5,3,P,cervical,straight through
+J1,6,3,N,cervical,straight through
+J1,7,4,P,cervical,straight through
+J1,8,4,N,cervical,straight through
+J1,9,5,P,cervical,straight through
+J1,10,5,N,cervical,straight through
+J1,11,6,P,cervical,straight through
+J1,12,6,N,cervical,straight through
+J1,13,7,P,cervical,straight through
+J1,14,7,N,cervical,straight through
+J1,15,8,P,cervical,straight through
+J1,16,8,N,cervical,straight through
+J1,17,,GND,receiver only,isolate at far end
+J1,18,,GND,receiver only,isolate at far end
+J1,19,,NC,receiver only,isolate at far end
+J1,20,,NC,receiver only,isolate at far end
+J2,1,9,P,cervical,straight through
+J2,2,9,N,cervical,straight through
+J2,3,10,P,cervical,straight through
+J2,4,10,N,cervical,straight through
+J2,5,11,P,cervical,straight through
+J2,6,11,N,cervical,straight through
+J2,7,12,P,cervical,straight through
+J2,8,12,N,cervical,straight through
+J2,9,13,P,cervical,straight through
+J2,10,13,N,cervical,straight through
+J2,11,14,P,cervical,straight through
+J2,12,14,N,cervical,straight through
+J2,13,15,P,cervical,straight through
+J2,14,15,N,cervical,straight through
+J2,15,16,P,cervical,straight through
+J2,16,16,N,cervical,straight through
+J2,17,,GND,receiver only,isolate at far end
+J2,18,,GND,receiver only,isolate at far end
+J2,19,,NC,receiver only,isolate at far end
+J2,20,,NC,receiver only,isolate at far end
+J3,1,17,P,cervical,straight through
+J3,2,17,N,cervical,straight through
+J3,3,18,P,cervical,straight through
+J3,4,18,N,cervical,straight through
+J3,5,19,P,cervical,straight through
+J3,6,19,N,cervical,straight through
+J3,7,20,P,cervical,straight through
+J3,8,20,N,cervical,straight through
+J3,9,21,P,cervical,straight through
+J3,10,21,N,cervical,straight through
+J3,11,22,P,cervical,straight through
+J3,12,22,N,cervical,straight through
+J3,13,23,P,cervical,straight through
+J3,14,23,N,cervical,straight through
+J3,15,24,P,cervical,straight through
+J3,16,24,N,cervical,straight through
+J3,17,,GND,receiver only,isolate at far end
+J3,18,,GND,receiver only,isolate at far end
+J3,19,,NC,receiver only,isolate at far end
+J3,20,,NC,receiver only,isolate at far end
+J4,1,25,P,cervical,straight through
+J4,2,25,N,cervical,straight through
+J4,3,26,P,cervical,straight through
+J4,4,26,N,cervical,straight through
+J4,5,27,P,cervical,straight through
+J4,6,27,N,cervical,straight through
+J4,7,28,P,cervical,straight through
+J4,8,28,N,cervical,straight through
+J4,9,29,P,cervical,straight through
+J4,10,29,N,cervical,straight through
+J4,11,30,P,cervical,straight through
+J4,12,30,N,cervical,straight through
+J4,13,31,P,cervical,straight through
+J4,14,31,N,cervical,straight through
+J4,15,32,P,cervical,straight through
+J4,16,32,N,cervical,straight through
+J4,17,,GND,receiver only,isolate at far end
+J4,18,,GND,receiver only,isolate at far end
+J4,19,,NC,receiver only,isolate at far end
+J4,20,,NC,receiver only,isolate at far end
+J8,1,33,P,left target,straight through
+J8,2,33,N,left target,straight through
+J8,3,34,P,right target,straight through
+J8,4,34,N,right target,straight through
+J8,5,35,P,left antagonist,straight through
+J8,6,35,N,left antagonist,straight through
+J8,7,36,P,right antagonist,straight through
+J8,8,36,N,right antagonist,straight through
+J8,9,37,P,left neck,straight through
+J8,10,37,N,left neck,straight through
+J8,11,38,P,right neck,straight through
+J8,12,38,N,right neck,straight through
+J8,13,39,P,ECG surrogate,straight through
+J8,14,39,N,ECG surrogate,straight through
+J8,15,40,P,witness,straight through
+J8,16,40,N,witness,straight through
+J8,17,,GND,receiver only,isolate at far end
+J8,18,,GND,receiver only,isolate at far end
+J8,19,,NC,receiver only,isolate at far end
+J8,20,,NC,receiver only,isolate at far end
+J11,1,41,P,FC3,straight through
+J11,2,41,N,FC3,straight through
+J11,3,42,P,FCz,straight through
+J11,4,42,N,FCz,straight through
+J11,5,43,P,FC4,straight through
+J11,6,43,N,FC4,straight through
+J11,7,44,P,C3,straight through
+J11,8,44,N,C3,straight through
+J11,9,45,P,Cz,straight through
+J11,10,45,N,Cz,straight through
+J11,11,46,P,C4,straight through
+J11,12,46,N,C4,straight through
+J11,13,47,P,CP3,straight through
+J11,14,47,N,CP3,straight through
+J11,15,48,P,CP4,straight through
+J11,16,48,N,CP4,straight through
+J11,17,,GND,receiver only,isolate at far end
+J11,18,,GND,receiver only,isolate at far end
+J11,19,,NC,receiver only,isolate at far end
+J11,20,,NC,receiver only,isolate at far end

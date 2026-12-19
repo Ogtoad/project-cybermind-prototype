@@ -1,0 +1,13 @@
+Geometries in cache: 53
+Geometry cache size in bytes: 223768
+CGAL Polyhedrons in cache: 21
+CGAL cache size in bytes: 12276432
+Total rendering time: 0:00:05.374
+   Top level object is a 3D object:
+   Simple:        yes
+   Vertices:     1768
+   Halfedges:    5304
+   Edges:        2652
+   Halffacets:   1788
+   Facets:        894
+   Volumes:         2

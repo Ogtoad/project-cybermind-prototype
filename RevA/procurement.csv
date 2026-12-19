@@ -1,0 +1,15 @@
+﻿Stage,Item,Candidate / required specification,Qty,Disposition,Source
+A: bench,8-channel AFE evaluation kit,TI ADS1299EEGFE-PDK,1,Confirm legacy software / supported capture and quote before order; simulator only,https://www.ti.com/tool/ADS1299EEGFE-PDK
+A: bench,Calibrated biopotential test source,Laboratory simulator or precision low-noise source with verified microvolt amplitude and relevant bandwidth,1,Select after verifying 1.5 kHz bandwidth and calibration; no patient connections,
+A: bench,Test fixture / dummy source impedance,Shielded bench fixture with characterized impedance and shorted-input mode,1 set,Specify after AFE input requirements; not a human interface,
+A: bench,Test cabling & instruments,"Shielded cables, applicable adapters, suitable lab measurement equipment",1 set,Inventory existing equipment first,
+A: mechanical,Anatomical mannequin / flexible materials,"Neck/upper-back fixture, stretch textile, straps, electrode holder mockups",1 set,Fit testing only; no human application,
+B: custom bench PCB,8-channel AFE IC,TI ADS1299IPAG (TQFP-64),4 + optional spares,Deferred until performance down-select; alternative AFE possible,https://www.ti.com/product/ADS1299/part-details/ADS1299IPAG
+B: custom bench PCB,Digital capture processor,"MCU or FPGA development board with SPI/DMA, adequate sustained throughput",1,Select based on data integrity and timing test; exact MPN TBD,
+B: custom bench PCB,Clock and reset,Common clock distribution and reset support per AFE datasheet,1 set,Exact component and timing TBD,
+B: custom bench PCB,Power reference and regulators,"Low-noise analog and logic supplies, voltage reference, decoupling",1 set,Values/MPNs TBD after schematic,
+B: custom bench PCB,Signal connector and passives,"Input network, resistors, capacitors, test points and shielded bench connectors",1 set,Finalize only after schematic review and safety scope,
+B: custom bench PCB,PCB and enclosure,"PCB fab, assembled prototype, nonconductive enclosure",1–2,"Deferred until ERC, DRC, and Gerber review; bench only",
+C: human research path,Research amplifier,BioSemi ActiveTwo or lab-supplied suitable acquisition system,1,"Obtain vendor confirmation of intended use, isolation, rate and channel configuration; separate approved path",https://www.biosemi.com/activetwo_full_specs.htm
+C: human research path,ESG active electrodes / custom holders,Vendor-compatible skin electrodes and SC10X/U-informed patch,16 channels pilot,Procure after approved protocol and compatibility review,https://doi.org/10.1016/j.clinph.2025.2110824
+C: human research path,"EEG, EMG, ECG electrodes and accessories","Vendor-approved leads, paste, holders, reference/bias and differential channel interfaces",8 EEG + 6 EMG + 2 ECG channels,Final electrode count depends on vendor montage; defer pending protocol,

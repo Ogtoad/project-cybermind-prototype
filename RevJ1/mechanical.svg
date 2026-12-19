@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1188 840">
+<rect x="0" y="0" width="1188" height="840" rx="7" fill="#f7fafb"/>
+<text x="42" y="43" font-family="DejaVu Sans" font-size="16" fill="#007569" font-weight="700">AXLE AB    /    AFE48     +     J1      •      ENGINEERING REVIEW                                          18 DEC 2026     /     01</text>
+<text x="42" y="99" font-family="DejaVu Sans" font-size="36" fill="#10283e" font-weight="700">Mechanical interfaces</text>
+<text x="42" y="811" font-family="DejaVu Sans" font-size="15" fill="#a83f19" font-weight="700">PHANTOM ONLY    /    NO BODY CONTACT                                      FABRICATION HOLD    •    VERIFY BEFORE RELEASE</text>
+<text x="42" y="132" font-family="DejaVu Sans" font-size="15" fill="#10283e" font-weight="400">Component side   /   millimetres from upper left   /   +X right, +Y down   /   connector locations are pin 1</text>
+<rect x="50" y="165" width="492" height="594" rx="7" fill="#10283e"/>
+<circle cx="62" cy="177" r="5" fill="#ffffff"/>
+<circle cx="62" cy="747" r="5" fill="#ffffff"/>
+<circle cx="530" cy="177" r="5" fill="#ffffff"/>
+<circle cx="530" cy="747" r="5" fill="#ffffff"/>
+<rect x="56.19" y="218.0" width="28" height="92" rx="7" fill="#347883"/>
+<text x="97.0" y="270.48" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="700">J1</text>
+<circle cx="74.0" cy="294.48" r="3.5" fill="#ffce72"/>
+<rect x="507.80999999999995" y="218.0" width="28" height="92" rx="7" fill="#347883"/>
+<text x="466.0" y="269.52" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="700">J2</text>
+<circle cx="518.0" cy="233.51999999999998" r="3.5" fill="#ffce72"/>
+<rect x="56.19" y="416.0" width="28" height="92" rx="7" fill="#347883"/>
+<text x="97.0" y="468.48" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="700">J3</text>
+<circle cx="74.0" cy="492.48" r="3.5" fill="#ffce72"/>
+<rect x="507.80999999999995" y="416.0" width="28" height="92" rx="7" fill="#347883"/>
+<text x="466.0" y="467.52" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="700">J4</text>
+<circle cx="518.0" cy="431.52" r="3.5" fill="#ffce72"/>
+<rect x="269.14" y="169.4" width="8" height="183" rx="7" fill="#527286"/>
+<text x="263.14" y="374.4" font-family="DejaVu Sans" font-size="13" fill="white" font-weight="400">J5</text>
+<circle cx="273.14" cy="173.4" r="3.5" fill="#ffce72"/>
+<rect x="283.25" y="732.0" width="26" height="18" rx="7" fill="#007569"/>
+<text x="316.25" y="745.0" font-family="DejaVu Sans" font-size="13" fill="white" font-weight="400">J6</text>
+<circle cx="292.25" cy="741.0" r="3.5" fill="#ffce72"/>
+<rect x="314.86" y="169.4" width="8" height="183" rx="7" fill="#527286"/>
+<text x="308.86" y="374.4" font-family="DejaVu Sans" font-size="13" fill="white" font-weight="400">J7</text>
+<circle cx="318.86" cy="173.4" r="3.5" fill="#ffce72"/>
+<rect x="56.19" y="614.0" width="28" height="92" rx="7" fill="#347883"/>
+<text x="97.0" y="666.48" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="700">J8</text>
+<circle cx="74.0" cy="690.48" r="3.5" fill="#ffce72"/>
+<rect x="250.0" y="191.0" width="8" height="46" rx="7" fill="#527286"/>
+<text x="219.0" y="213.0" font-family="DejaVu Sans" font-size="13" fill="white" font-weight="400">J9</text>
+<circle cx="254.0" cy="195.0" r="3.5" fill="#ffce72"/>
+<rect x="334.0" y="191.0" width="8" height="46" rx="7" fill="#527286"/>
+<text x="350.0" y="213.0" font-family="DejaVu Sans" font-size="13" fill="white" font-weight="400">J10</text>
+<circle cx="338.0" cy="195.0" r="3.5" fill="#ffce72"/>
+<rect x="507.80999999999995" y="614.0" width="28" height="92" rx="7" fill="#347883"/>
+<text x="466.0" y="665.52" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="700">J11</text>
+<circle cx="518.0" cy="629.52" r="3.5" fill="#ffce72"/>
+<rect x="174" y="244" width="40" height="40" rx="7" fill="#225272"/>
+<text x="182" y="269" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="400">U1</text>
+<rect x="378" y="244" width="40" height="40" rx="7" fill="#225272"/>
+<text x="386" y="269" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="400">U2</text>
+<rect x="174" y="442" width="40" height="40" rx="7" fill="#225272"/>
+<text x="182" y="467" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="400">U3</text>
+<rect x="378" y="442" width="40" height="40" rx="7" fill="#225272"/>
+<text x="386" y="467" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="400">U4</text>
+<rect x="174" y="640" width="40" height="40" rx="7" fill="#225272"/>
+<text x="182" y="665" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="400">U8</text>
+<rect x="378" y="640" width="40" height="40" rx="7" fill="#225272"/>
+<text x="386" y="665" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="400">U9</text>
+<text x="198" y="575" font-family="DejaVu Sans" font-size="15" fill="white" font-weight="400">164 × 198 mm   /   6 layers</text>
+<text x="590" y="201" font-family="DejaVu Sans" font-size="23" fill="#007569" font-weight="700">Enclosure datum</text>
+<text x="590" y="237" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Four Ø2.7 mm holes on a 156 × 190 mm pattern.</text>
+<text x="590" y="264" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">M2.5 insulating hardware. Check head and post clearance.</text>
+<text x="590" y="291" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Leave the USB end above J5 and J7 accessible.</text>
+<text x="590" y="398" font-family="DejaVu Sans" font-size="23" fill="#007569" font-weight="700">Input harnesses</text>
+<text x="590" y="434" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">J1 / J2     01–16      •      J3 / J4     17–32</text>
+<text x="590" y="461" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">J8     33–40 auxiliary      •      J11     41–48 EEG</text>
+<text x="590" y="488" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Amber dots mark pin 1. Opposite edges rotate 180°.</text>
+<text x="590" y="515" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Use 16 signal wires per keyed 18-position plug.</text>
+<text x="590" y="595" font-family="DejaVu Sans" font-size="23" fill="#007569" font-weight="700">Service and power</text>
+<text x="590" y="631" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">J9 events and J10 sensor bus use 3.3 V logic.</text>
+<text x="590" y="658" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">J6 pin 1 is +7 V. Pin 2 is bench ground.</text>
+<text x="590" y="685" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Use mechanical.csv and outline.dxf for dimensions.</text>
+<text x="590" y="712" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Drawing symbols show locations only. Check mating fit.</text></svg>

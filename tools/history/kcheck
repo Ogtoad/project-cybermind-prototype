@@ -1,0 +1,9 @@
+set -e
+cp kr$1 kchosen
+python layout2.py
+/usr/bin/python3 board2.py final
+cd RevJ2
+export XDG_CONFIG_HOME=/tmp/revicfg
+kicad-cli pcb drc --refill-zones --save-board --schematic-parity -o drc.rpt cad/*pcb
+grep '^\[' drc.rpt|cut -d: -f1|sort|uniq -c
+head -14 drc.rpt

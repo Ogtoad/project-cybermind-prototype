@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1188 840">
+<rect x="0" y="0" width="1188" height="840" rx="7" fill="#f7fafb"/>
+<text x="42" y="43" font-family="DejaVu Sans" font-size="16" fill="#007569" font-weight="700">AXLE AB    /    AFE48     +     J2      •      ENGINEERING REVIEW                                          18 DEC 2026     /     06</text>
+<text x="42" y="99" font-family="DejaVu Sans" font-size="36" fill="#10283e" font-weight="700">Manufacturing estimate    /    SEK excluding VAT</text>
+<text x="42" y="811" font-family="DejaVu Sans" font-size="15" fill="#a83f19" font-weight="700">PHANTOM ONLY    /    NO BODY CONTACT                                      FABRICATION HOLD    •    VERIFY BEFORE RELEASE</text>
+<text x="42" y="142" font-family="DejaVu Sans" font-size="15" fill="#10283e" font-weight="400">Budgetary estimates   •   18 December 2026   •   USD planning assumption 10 SEK   •   no supplier quotes</text>
+<text x="52" y="223" font-family="DejaVu Sans" font-size="17" fill="#007569" font-weight="700">Boards</text>
+<text x="52" y="277" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">1</text>
+<text x="52" y="332" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">5</text>
+<text x="52" y="387" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">10</text>
+<text x="211" y="223" font-family="DejaVu Sans" font-size="17" fill="#007569" font-weight="700">PCB parts</text>
+<text x="211" y="277" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">6,912</text>
+<text x="211" y="332" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">28,059</text>
+<text x="211" y="387" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">55,490</text>
+<text x="370" y="223" font-family="DejaVu Sans" font-size="17" fill="#007569" font-weight="700">Bare boards</text>
+<text x="370" y="277" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">2,400</text>
+<text x="370" y="332" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">3,100</text>
+<text x="370" y="387" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">4,600</text>
+<text x="529" y="223" font-family="DejaVu Sans" font-size="17" fill="#007569" font-weight="700">Assembly</text>
+<text x="529" y="277" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">2,107</text>
+<text x="529" y="332" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">5,333</text>
+<text x="529" y="387" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">9,366</text>
+<text x="688" y="223" font-family="DejaVu Sans" font-size="17" fill="#007569" font-weight="700">Kits</text>
+<text x="688" y="277" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">1,930</text>
+<text x="688" y="332" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">9,652</text>
+<text x="688" y="387" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">19,303</text>
+<text x="847" y="223" font-family="DejaVu Sans" font-size="17" fill="#007569" font-weight="700">Freight</text>
+<text x="847" y="277" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">500</text>
+<text x="847" y="332" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">500</text>
+<text x="847" y="387" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="400">500</text>
+<text x="1006" y="223" font-family="DejaVu Sans" font-size="17" fill="#007569" font-weight="700">Each</text>
+<text x="1006" y="277" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="700">13,849</text>
+<text x="1006" y="332" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="700">9,329</text>
+<text x="1006" y="387" font-family="DejaVu Sans" font-size="22" fill="#10283e" font-weight="700">8,926</text>
+<text x="52" y="445" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">All columns except “Each” show lot totals. The quantity column counts receivers.</text>
+<text x="42" y="510" font-family="DejaVu Sans" font-size="22" fill="#007569" font-weight="700">Included</text>
+<text x="42" y="552" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Six converters, PCB components and controller,</text>
+<text x="42" y="580" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">six harnesses, tray, lid, mounting hardware,</text>
+<text x="42" y="608" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">assembly, inspection and freight allowance.</text>
+<text x="42" y="636" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">One board uses 5,976 SEK of ADS1299 parts.</text>
+<text x="598" y="510" font-family="DejaVu Sans" font-size="22" fill="#007569" font-weight="700">Outside this budget</text>
+<text x="598" y="552" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Isolation equipment, local supplies, fixtures,</text>
+<text x="598" y="580" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">test instruments, sensor modules, development,</text>
+<text x="598" y="608" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">rework and human-use qualification.</text>
+<text x="598" y="636" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Reprice the BOM and obtain assembly quotes.</text>
+<text x="42" y="748" font-family="DejaVu Sans" font-size="16" fill="#007569" font-weight="700">Editable model    /    cost/inputs.csv   +   cost/assumptions.json   →   python3 cost/estimate.py</text></svg>

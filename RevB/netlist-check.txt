@@ -1,0 +1,3 @@
+PASS: 153 expected pin assignments match the exported KiCad netlist; all 64 ADC pins accounted for.
+PASS: 16 analog input nets independent (eight differential channels).
+NC entries expected to be either missing from the netlist or explicitly unconnected.

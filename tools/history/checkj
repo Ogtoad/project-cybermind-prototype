@@ -1,0 +1,7 @@
+set -e
+python rj.py
+cd RevJ0/cad
+kicad-cli sch erc -o ../erc.txt AFE48-J0.kicad_sch
+kicad-cli sch export netlist --format kicadxml -o ../nets.xml AFE48-J0.kicad_sch
+kicad-cli sch export pdf -o ../AFE48-J0.pdf AFE48-J0.kicad_sch
+head -16 ../erc.txt

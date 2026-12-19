@@ -1,0 +1,6 @@
+Mode 0 PASS: complete burst and eight fault paths
+PASS: channel order, signed extremes, tick wrap and malformed data
+Mode 1 PASS: complete burst and eight fault paths
+PASS: channel order, signed extremes, tick wrap and malformed data
+Mode 2 PASS: complete burst and eight fault paths
+PASS: channel order, signed extremes, tick wrap and malformed data

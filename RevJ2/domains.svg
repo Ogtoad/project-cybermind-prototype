@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1188 840">
+<rect x="0" y="0" width="1188" height="840" rx="7" fill="#f7fafb"/>
+<text x="42" y="43" font-family="DejaVu Sans" font-size="16" fill="#007569" font-weight="700">AXLE AB    /    AFE48     +     J2      •      ENGINEERING REVIEW                                          18 DEC 2026     /     03</text>
+<text x="42" y="99" font-family="DejaVu Sans" font-size="36" fill="#10283e" font-weight="700">Power distribution and isolation boundary</text>
+<text x="42" y="811" font-family="DejaVu Sans" font-size="15" fill="#a83f19" font-weight="700">PHANTOM ONLY    /    NO BODY CONTACT                                      FABRICATION HOLD    •    VERIFY BEFORE RELEASE</text>
+<text x="42" y="133" font-family="DejaVu Sans" font-size="15" fill="#10283e" font-weight="400">Proposed bench installation   /   external USB barrier   /   all receiver connectors share one local ground</text>
+<rect x="42" y="167" width="240" height="302" rx="7" fill="#e1eaf2"/>
+<rect x="309" y="167" width="228" height="302" rx="7" fill="#ffe9dc"/>
+<rect x="565" y="167" width="581" height="302" rx="7" fill="#d9efec"/>
+<text x="59" y="202" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">HOST</text>
+<text x="326" y="202" font-family="DejaVu Sans" font-size="16" fill="#a83f19" font-weight="700">EXTERNAL</text>
+<text x="583" y="202" font-family="DejaVu Sans" font-size="16" fill="#007569" font-weight="700">RECEIVER DOMAIN</text>
+<text x="61" y="263" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="700">Computer USB</text>
+<text x="325" y="263" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="700">ISOUSB211 EVM</text>
+<text x="580" y="263" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="700">Teensy USB</text>
+<text x="859" y="263" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="700">SPI A + B to six ADCs</text>
+<text x="580" y="343" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="700">Local 5 V</text>
+<text x="580" y="411" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="700">J6 → F1 → D1</text>
+<text x="859" y="390" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="700">U5   5 V analog plane</text>
+<text x="859" y="433" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="700">U6   3.3 V logic traces</text>
+<path d="M215 257L315 257" stroke="#338779" stroke-width="2.5"/>
+<path d="M494 257L570 257" stroke="#338779" stroke-width="2.5"/>
+<path d="M705 257L844 257" stroke="#338779" stroke-width="2.5"/>
+<path d="M625 320L625 279" stroke="#338779" stroke-width="2.5"/>
+<path d="M724 405L795 405" stroke="#338779" stroke-width="2.5"/>
+<path d="M795 385L795 427" stroke="#338779" stroke-width="2.5"/>
+<path d="M795 385L846 385" stroke="#338779" stroke-width="2.5"/>
+<path d="M795 427L846 427" stroke="#338779" stroke-width="2.5"/>
+<text x="326" y="309" font-family="DejaVu Sans" font-size="16" fill="#a83f19" font-weight="400">Data barrier only</text>
+<text x="326" y="340" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Local downstream</text>
+<text x="326" y="366" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">power required</text>
+<text x="60" y="395" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">No shared shield</text>
+<text x="60" y="420" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">or ground bypass</text>
+<text x="45" y="535" font-family="DejaVu Sans" font-size="23" fill="#007569" font-weight="700">Power checks</text>
+<text x="45" y="578" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">Six converters alone draw an estimated 42.84 mA</text>
+<text x="45" y="607" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">on 5 V and 6 mA on 3.3 V. Include U7, Y1, pull-ups,</text>
+<text x="45" y="636" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">inrush and switching before selecting a supply.</text>
+<text x="45" y="665" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">Check startup, rail droop and clamp backfeed.</text>
+<text x="605" y="535" font-family="DejaVu Sans" font-size="23" fill="#007569" font-weight="700">Boundary checks</text>
+<text x="605" y="578" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">Keep power supplies, sensor wiring, instruments</text>
+<text x="605" y="607" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">and cable shields from bridging the barrier.</text>
+<text x="605" y="636" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">Verify the complete assembly before energizing.</text>
+<text x="605" y="665" font-family="DejaVu Sans" font-size="17" fill="#10283e" font-weight="400">This board has no onboard isolation.</text>
+<text x="45" y="743" font-family="DejaVu Sans" font-size="16" fill="#a83f19" font-weight="700">The external isolator and local supplies are outside the PCB BOM. This arrangement has no patient safety qualification.</text></svg>

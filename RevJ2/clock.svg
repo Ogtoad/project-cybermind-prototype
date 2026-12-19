@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1188 840">
+<rect x="0" y="0" width="1188" height="840" rx="7" fill="#f7fafb"/>
+<text x="42" y="43" font-family="DejaVu Sans" font-size="16" fill="#007569" font-weight="700">AXLE AB    /    AFE48     +     J2      •      ENGINEERING REVIEW                                          18 DEC 2026     /     04</text>
+<text x="42" y="99" font-family="DejaVu Sans" font-size="36" fill="#10283e" font-weight="700">Clock integrity and startup</text>
+<text x="42" y="811" font-family="DejaVu Sans" font-size="15" fill="#a83f19" font-weight="700">PHANTOM ONLY    /    NO BODY CONTACT                                      FABRICATION HOLD    •    VERIFY BEFORE RELEASE</text>
+<text x="42" y="136" font-family="DejaVu Sans" font-size="15" fill="#10283e" font-weight="400">Clock copper after each 33 Ω resistor   /   summed lengths include pull-down branches</text>
+<text x="42" y="193" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK1</text>
+<rect x="145" y="176" width="519.2192" height="20" rx="7" fill="#007569"/>
+<text x="755" y="193" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">81.128 mm</text>
+<text x="930" y="193" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">3 vias</text>
+<text x="42" y="238" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK2</text>
+<rect x="145" y="221" width="564.0384" height="20" rx="7" fill="#007569"/>
+<text x="755" y="238" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">88.131 mm</text>
+<text x="930" y="238" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">4 vias</text>
+<text x="42" y="283" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK3</text>
+<rect x="145" y="266" width="271.5392" height="20" rx="7" fill="#007569"/>
+<text x="755" y="283" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">42.428 mm</text>
+<text x="930" y="283" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">2 vias</text>
+<text x="42" y="328" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK4</text>
+<rect x="145" y="311" width="239.8336" height="20" rx="7" fill="#007569"/>
+<text x="755" y="328" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">37.474 mm</text>
+<text x="930" y="328" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">2 vias</text>
+<text x="42" y="373" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK5</text>
+<rect x="145" y="356" width="468.9088" height="20" rx="7" fill="#007569"/>
+<text x="755" y="373" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">73.267 mm</text>
+<text x="930" y="373" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">0 vias</text>
+<text x="42" y="418" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="700">/CLK6</text>
+<rect x="145" y="401" width="555.7184000000001" height="20" rx="7" fill="#007569"/>
+<text x="755" y="418" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">86.831 mm</text>
+<text x="930" y="418" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">3 vias</text>
+<text x="42" y="510" font-family="DejaVu Sans" font-size="22" fill="#007569" font-weight="700">Fanout</text>
+<text x="42" y="552" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Y1 drives U10 pin 5. Pin 6 feeds six LVC inputs.</text>
+<text x="42" y="580" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">U7 drives banks 1–4. U10 drives banks 5–6.</text>
+<text x="42" y="608" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Allow about 30 pF typical gate load before traces.</text>
+<text x="42" y="636" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Confirm waveforms at the loads and verify no extra</text>
+<text x="42" y="664" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">threshold crossings with both SPI buses running.</text>
+<text x="598" y="510" font-family="DejaVu Sans" font-size="22" fill="#007569" font-weight="700">Safe startup for phantom tests</text>
+<text x="598" y="552" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Hold RUN, START, RESET_N and PWDN_N low.</text>
+<text x="598" y="580" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">After stable rails deassert CS, release PWDN_N,</text>
+<text x="598" y="608" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">enable RUN and verify clocks. Wait for both tPOR</text>
+<text x="598" y="636" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">and VCAP1 readiness before the reset pulse.</text>
+<text x="598" y="664" font-family="DejaVu Sans" font-size="16" fill="#10283e" font-weight="400">Check timing against TI ADS1299 §11.</text>
+<text x="42" y="746" font-family="DejaVu Sans" font-size="16" fill="#a83f19" font-weight="400">The ground audit flags 7 of 161 digital vias above 3 mm to the nearest ground via. Review returns.csv before ordering.</text></svg>

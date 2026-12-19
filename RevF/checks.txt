@@ -1,0 +1,8 @@
+PASS | 1152 pin assignments including 256 converter pins and all 32 input pairs
+PASS | buffered clocks and START, dual SPI, four chip selects and four DRDY lines
+PASS | 366 physical components
+PASS | 18 BOM lines match all 366 placement references
+PASS | 11 Gerber end markers, 716 plated holes and 4 NPTH, no CAM geometry inspection
+PASS | 6 ARM ELF images
+PASS | 3 distinct Intel HEX images with valid checksums
+PASS | all 20 USB controller harness nets match the schematic

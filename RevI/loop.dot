@@ -1,0 +1,25 @@
+digraph AFE40 {
+graph [bgcolor="#f5f8fc",pad=.35,ranksep=.46,nodesep=.32,fontname="Helvetica Bold",fontsize=19,fontcolor="#183357",labelloc=t,label="AFE40   /   REV I     ·     Phantom feedback loop\n "]
+node [shape=box,style="filled,rounded",color="#bad0de",fillcolor="white",fontname="Helvetica",fontsize=12,margin="0.2,0.12",fontcolor="#142943"]
+edge [color="#55768f",fontname="Helvetica",fontsize=10,fontcolor="#3d5267",arrowsize=.75]
+h [label="H2 grid or simulator\n32 signals + REF"]
+a [label="Auxiliary simulator\n8 differential pairs"]
+c [label="2.048 MHz + START\n5 clock branches",fillcolor="#d6ebfb"]
+x [label="J1–4   ·   U1–4\n32 cervical channels"]
+y [label="J8   ·   U8\n8 control channels"]
+h->x;a->y;c->x;c->y
+t [label="Teensy 4.1   /   J5 + J7\n5 DRDY edges → 1 epoch",fillcolor="#183357",fontcolor="white"]
+x->t [label="  SPI A + B"];y->t [label="  SPI B"]
+s [label="J10   ·   I²C + IRQ\nIMU and force modules"]
+s->t
+p [label="Host acquisition\nValidate, archive and replay"]
+t->p [label="  USB"]
+d [label="Host feedback display\nHold neutral on fault",fillcolor="#cff4ea"]
+p->d
+m [label="External optical detector\nConditioned display edge"]
+d->m [label="  Light"]
+m->t [label="  J9.5 timestamp",color="#078877",constraint=false]
+{rank=same;h;c;a}
+{rank=same;x;y;s}
+{rank=same;p;m}
+}

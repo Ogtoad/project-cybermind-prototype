@@ -1,0 +1,6 @@
+PASS | 1152 pin assignments including 256 converter pins and all 32 input pairs
+PASS | buffered clocks and START, dual SPI, four chip selects and four DRDY lines
+PASS | 366 physical components
+PASS | 19 BOM lines match all 366 placement references
+PASS | 11 Gerber end markers, 696 drill coordinates, no CAM geometry inspection
+PASS | 6 ARM ELF images
