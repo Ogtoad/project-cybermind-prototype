@@ -1,0 +1,25 @@
+Cybermind bench mismatch_cm
+Cdiff p n 2.2n
+Vp srcp 0 dc 0 ac 1 0
+Rep srcp jackp 5000
+Clp jackp 0 100p
+Rap jackp kp 2200
+Cclampp kp 0 4p
+Rbp kp p 1000
+Cinp p 0 10p
+Vn srcn 0 dc 0 ac 1 0
+Ren srcn jackn 10000
+Cln jackn 0 100p
+Ran jackn kn 2200
+Cclampn kn 0 4p
+Rbn kn n 1000
+Cinn n 0 10p
+
+.control
+set wr_singlescale
+set numdgt=12
+ac dec 40 1 1Meg
+wrdata build/mismatch_cm.dat v(p,n)
+quit
+.endc
+.end

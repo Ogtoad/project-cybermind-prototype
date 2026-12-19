@@ -6,6 +6,8 @@ Can a cervical surface array distinguish intended limb movements before measurab
 
 ## Current baseline • 19 December 2026
 
+[Rev L](RevL/README.md) adds the current firmware, a six-via PCB candidate, ngspice models, synthetic injection and bench checks. Generate the L board separately. J2 manufacturing plots remain historical.
+
 [J2 design review](RevJ2/AFE48-J2-review.pdf) and [J2 release checks](RevJ2/README.md) cover the receiver. [Rev K](RevK/README.md) adds Teensy 4.1 firmware, a binary recorder, replay and fault tests for that board. Start with the simulator below. Nominal rates are build settings. Hardware throughput and noise remain unmeasured.
 
 ```sh
@@ -27,7 +29,7 @@ python3 host/cybermind.py replay demo.cmk --csv demo.csv
 
 ## History
 
-[Rev A](RevA/) · [B](RevB/) · [C](RevC/) · [D](RevD/) · [E](RevE/) · [F](RevF/) · [G](RevG/) · [H](RevH/) · [I](RevI/) · [J0](RevJ0/) · [J1](RevJ1/) · [J2](RevJ2/) · [K](RevK/)
+[Rev A](RevA/) · [B](RevB/) · [C](RevC/) · [D](RevD/) · [E](RevE/) · [F](RevF/) · [G](RevG/) · [H](RevH/) · [I](RevI/) · [J0](RevJ0/) · [J1](RevJ1/) · [J2](RevJ2/) · [K](RevK/) · [L](RevL/)
 
 These are recovered design snapshots in one import. Older wiring, firmware, cost estimates and manufacturing plots apply only to their own revisions. Use the J2 harness drawings for the present board. Archived [generation scripts](tools/history/) preserve design decisions and may depend on temporary files, specific tool versions and working directories. Some overwrite designs. Run only on disposable copies. Historical Rev E text fragments are in research/front.md and research/live.md.
 

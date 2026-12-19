@@ -1,0 +1,15 @@
+Cybermind bench CLK4_22
+Vgate in 0 pulse(0 3.3 2n 1n 1n 15n 40n)
+Rout in a 17
+Rseries a tx 22
+Tline tx 0 rx 0 Z0=50 TD=0.2248n
+Cload rx 0 8p
+Rload rx 0 1G
+.control
+set wr_singlescale
+set numdgt=12
+tran 5p 35n
+wrdata build/CLK4_22.dat v(rx)
+quit
+.endc
+.end

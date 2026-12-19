@@ -1,0 +1,17 @@
+Cybermind bench clamp_5
+Vjack jack 0 0
+Vrail rail 0 5
+Ra jack k 2200
+Rb k pin 1000
+Rinput pin 0 1G
+Dhigh k rail approx
+Dlow 0 k approx
+.model approx D(Is=1e-12 N=1.5 Rs=2)
+.control
+set wr_singlescale
+set numdgt=12
+dc Vjack -2 7 0.5
+wrdata build/clamp_5.dat v(pin) i(Vrail)
+quit
+.endc
+.end
