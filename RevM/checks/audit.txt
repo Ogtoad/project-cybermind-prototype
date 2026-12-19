@@ -1,0 +1,6 @@
+receiver 552 positions 541 SMD 182 PTH pads 1087 vias 4 NPTH, 11 Gerbers
+guard 38 positions 32 SMD 102 PTH pads 108 vias 0 NPTH, 11 Gerbers
+All 48 stack pins aligned. All 22 guarded paths matched. Receiver net identity preserved.
+Stack and loom pitch, polarity and pad order checked. Fitted populations 550 + 38.
+64 ideal latch states. Timing, ramp behavior and PCB logic require scope tests.
+Outer layer range 38.91 57.61 nominal 47.96

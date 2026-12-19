@@ -1,0 +1,29 @@
+PASS J2 socket assignments, bank order and all 48 channel identities
+PASS rate 2000 mode 0 40000 frames, wrap, channel order, signed limits, event, USB faults and corruption
+PASS rate 2000 mode 1 40000 frames, wrap, channel order, signed limits, event, USB faults and corruption
+PASS rate 2000 mode 2 40000 frames, wrap, channel order, signed limits, event, USB faults and corruption
+PASS rate 4000 mode 0 40000 frames, wrap, channel order, signed limits, event, USB faults and corruption
+PASS rate 4000 mode 1 40000 frames, wrap, channel order, signed limits, event, USB faults and corruption
+PASS rate 4000 mode 2 40000 frames, wrap, channel order, signed limits, event, USB faults and corruption
+PASS rate 8000 mode 0 40000 frames, wrap, channel order, signed limits, event, USB faults and corruption
+PASS rate 8000 mode 1 40000 frames, wrap, channel order, signed limits, event, USB faults and corruption
+PASS rate 8000 mode 2 40000 frames, wrap, channel order, signed limits, event, USB faults and corruption
+PASS host recorder, fragmented USB, start, stop, byte-exact archive
+   text	   data	    bss	    dec	    hex	filename
+  23872	  11968	  72736	 108576	  1a820	fw.elf
+   text	   data	    bss	    dec	    hex	filename
+  23872	  11968	  72736	 108576	  1a820	fw.elf
+   text	   data	    bss	    dec	    hex	filename
+  23872	  11968	  72736	 108576	  1a820	fw.elf
+   text	   data	    bss	    dec	    hex	filename
+  23872	  11968	  72736	 108576	  1a820	fw.elf
+   text	   data	    bss	    dec	    hex	filename
+  23872	  11968	  72736	 108576	  1a820	fw.elf
+   text	   data	    bss	    dec	    hex	filename
+  23872	  11968	  72736	 108576	  1a820	fw.elf
+   text	   data	    bss	    dec	    hex	filename
+  23872	  11968	  72736	 108576	  1a820	fw.elf
+   text	   data	    bss	    dec	    hex	filename
+  23872	  11968	  72736	 108576	  1a820	fw.elf
+   text	   data	    bss	    dec	    hex	filename
+  23872	  11968	  72736	 108576	  1a820	fw.elf

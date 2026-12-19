@@ -1,0 +1,15 @@
+candidate_MPN,footprint,process,insertion_face,count,references
+TMUX1574PWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,SMD,top,6,U1 U2 U3 U4 U5 U6
+TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,SMD,top,3,U7 U8 U9
+TSW-124-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x24_P2.54mm_Vertical,THT,underside,2,J5 J7
+RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,SMD,top,6,R11 R2 R4 R6 R7 R9
+SN74LVC1G74DCTR,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,SMD,top,1,U10
+GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,SMD,top,10,C1 C10 C2 C3 C4 C5 C6 C7 C8 C9
+TSW-102-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,THT,top,1,J4
+RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,SMD,top,1,R8
+RT0603BRD07110KL,Resistor_SMD:R_0603_1608Metric,SMD,top,1,R1
+RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,SMD,top,1,R10
+RT0603BRD0766K5L,Resistor_SMD:R_0603_1608Metric,SMD,top,2,R3 R5
+RC0603FR-0747KL,Resistor_SMD:R_0603_1608Metric,SMD,top,1,R12
+PPTC241LFBN-RC,Connector_PinSocket_2.54mm:PinSocket_1x24_P2.54mm_Vertical,THT,top,2,J1 J2
+TSW-104-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,THT,top,1,J3
